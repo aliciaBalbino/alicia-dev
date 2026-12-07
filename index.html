@@ -9,7 +9,8 @@
     <!-- Open Graph / WhatsApp Preview -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="alicia.dev | Soluções Digitais Sob Medida">
-    <meta property="og:description" content="Atendimento inteligente 24/7 com IA, Sites de Alta Conversão e Posicionamento no Google. Agende seu diagnóstico gratuito.">
+    <meta property="og:description" content="Sites de Alta Conversão, Posicionamento no Google e Atendimento Inteligente 24/7 com IA. Agende seu diagnóstico gratuito.">
+    <meta property="og:image" content="https://aliciabalbino.github.io/alicia-dev/assets/marca-alicia.jpeg">
     <meta property="og:locale" content="pt_BR">
     <meta name="theme-color" content="#14171F">
 
@@ -91,6 +92,21 @@
             box-shadow: 0 18px 40px -15px rgba(0, 240, 255, 0.12);
         }
 
+        /* Card exclusivo / lote fechado (IA - Formato 03) */
+        .waitlist-card {
+            background: linear-gradient(145deg, rgba(30, 36, 51, 0.72) 0%, rgba(23, 27, 38, 0.85) 100%);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .waitlist-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(255, 184, 0, 0.38);
+            box-shadow: 0 18px 40px -15px rgba(255, 184, 0, 0.14);
+        }
+
         /* =====================================================================
            CARDS DE PROJETOS: LINHAS LIMÍTROFES E FUNDO COM FADE-OUT GRADUAL
            ===================================================================== */
@@ -130,7 +146,7 @@
         }
 
         /* =====================================================================
-           IPHONE 16 PRO 3D FOTORREALISTA (TITÂNIO ESCOVADO + ROTAÇÃO 360° CONTÍNUA)
+           IPHONE 16 PRO 3D FOTORREALISTA
            ===================================================================== */
         .iphone-stage {
             perspective: 1500px;
@@ -527,7 +543,7 @@
     <main class="bg-tech-grid pt-24 sm:pt-32">
 
         <!-- =====================================================================
-             2. SEÇÃO HERO (ENXUTA E DIRETA)
+             2. SEÇÃO HERO
              ===================================================================== -->
         <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-16 sm:pb-24 text-center">
             
@@ -855,7 +871,10 @@
         </section>
 
         <!-- =====================================================================
-             5. SOLUÇÕES SOB MEDIDA (NOVA ORDEM: 01 IA -> 02 SITE -> 03 COMBO)
+             5. SOLUÇÕES SOB MEDIDA
+                - FORMATO 01: DESTAQUE COLORIDO (SITE ESTRATÉGICO)
+                - FORMATO 02: TONS DE AZUL / CIANO DISCRETO (COMBO POSICIONAMENTO)
+                - FORMATO 03: LISTA DE ESPERA VIP -> GOOGLE SHEETS (IA)
              ===================================================================== -->
         <section id="solucoes" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 border-t border-white/5">
             <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
@@ -873,34 +892,170 @@
             <!-- Grid dos 3 Formatos -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
 
-                <!-- FORMATO 01: ATENDIMENTO INTELIGENTE COM IA (COM ÍCONE DE ROBÔ) -->
+                <!-- FORMATO 01 (DESTAQUE PRINCIPAL COLORIDO): SITE ESTRATÉGICO DE CONVERSÃO -->
+                <div class="combo-highlight-wrapper flex">
+                    <div class="combo-highlight-inner w-full p-7 sm:p-8 flex flex-col justify-between relative">
+                        
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="font-mono text-xs uppercase tracking-wider text-neon-orange font-bold">Formato 01</span>
+                                <span class="px-3 py-1 rounded-full bg-gradient-to-r from-neon-cyan to-neon-orange text-obsidian text-xs font-extrabold tracking-wide uppercase shadow-md">
+                                    ★ Mais Escolhido
+                                </span>
+                            </div>
+
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">
+                                Site Estratégico de Conversão
+                            </h3>
+                            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+                                Um site rápido, moderno e persuasivo para passar autoridade e fechar clientes direto no WhatsApp.
+                            </p>
+
+                            <!-- Bloco Consultivo -->
+                            <div class="mt-5 pb-5 border-b border-white/10">
+                                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-neon-orange/15 border border-neon-orange/30 text-neon-orange font-mono text-xs font-semibold">
+                                    <span>&gt;_ Escopo sob medida • Sem mensalidade</span>
+                                </div>
+                            </div>
+
+                            <!-- Benefícios Enxutos -->
+                            <ul class="mt-5 space-y-3 text-sm text-slate-200">
+                                <li class="flex items-start gap-2.5">
+                                    <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span><strong class="text-white">Design exclusivo:</strong> visual profissional adaptado ao celular</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <svg class="w-4 h-4 text-neon-orange shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span><strong class="text-white">Textos persuasivos:</strong> estrutura pensada para gerar orçamentos</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span><strong class="text-white">SEO para Google:</strong> encontrado por quem busca seu serviço</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <svg class="w-4 h-4 text-neon-orange shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span><strong class="text-white">Conversão direta:</strong> botões estratégicos para seu WhatsApp</span>
+                                </li>
+                                <li class="flex items-start gap-2.5 p-3 rounded-xl bg-gradient-to-r from-neon-cyan/10 to-neon-orange/10 border border-neon-orange/30">
+                                    <span class="text-sm leading-none mt-0.5">🎁</span>
+                                    <span class="text-white font-medium text-xs sm:text-sm">
+                                        <strong class="text-neon-orange">BÔNUS:</strong> Domínio <span class="font-mono text-xs">.com.br</span> grátis por 1 ano.
+                                    </span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <button 
+                            type="button"
+                            onclick="openWhatsApp('pacote1')"
+                            class="mt-7 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-neon-whatsapp hover:bg-[#20bd5a] text-obsidian font-extrabold text-sm shadow-xl shadow-neon-whatsapp/25 transition-all active:scale-95 cursor-pointer"
+                        >
+                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                            </svg>
+                            <span>Avaliar site em uma call</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- FORMATO 02 (MENOS EVIDÊNCIA / APENAS TONS DE AZUL E CIANO): COMBO POSICIONAMENTO DIGITAL -->
                 <div class="glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="font-mono text-xs uppercase tracking-wider text-neon-cyan font-bold">Formato 01</span>
-                            <span class="px-3 py-1 rounded-full bg-gradient-to-r from-neon-cyan to-neon-orange text-obsidian text-xs font-extrabold tracking-wide uppercase shadow-md">
-                                ★ Atendimento 24/7
+                            <span class="font-mono text-xs uppercase tracking-wider text-slate-400">Formato 02</span>
+                            <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-slate-300">
+                                Combo Completo
+                            </span>
+                        </div>
+
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-white">
+                            Combo Posicionamento Digital
+                        </h3>
+                        <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+                            Presença completa: seu site no Google, sua empresa no Maps e seu WhatsApp pronto para converter.
+                        </p>
+
+                        <!-- Bloco Consultivo -->
+                        <div class="mt-5 pb-5 border-b border-white/10">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-neon-cyan/10 border border-neon-cyan/25 text-neon-cyan font-mono text-xs font-semibold">
+                                <span>&gt;_ Ecossistema completo • Sem mensalidade</span>
+                            </div>
+                        </div>
+
+                        <!-- Benefícios Enxutos (Apenas tons de azul/ciano) -->
+                        <ul class="mt-5 space-y-3 text-sm text-slate-200">
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span><strong class="text-white">Tudo do Site Estratégico:</strong> design sob medida, copy e SEO</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span><strong class="text-white">Google Empresas + Maps:</strong> destaque para clientes da sua região</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                                </svg>
+                                <span><strong class="text-white">WhatsApp Business organizado:</strong> catálogo e atendimento estruturados</span>
+                            </li>
+                            <li class="flex items-start gap-2.5 p-3 rounded-xl bg-neon-cyan/10 border border-neon-cyan/25">
+                                <span class="text-sm leading-none mt-0.5 text-neon-cyan font-mono font-bold">+</span>
+                                <span class="text-white font-medium text-xs sm:text-sm">
+                                    <strong class="text-neon-cyan">BÔNUS:</strong> Domínio <span class="font-mono text-xs">.com.br</span> grátis por 1 ano.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button 
+                        type="button"
+                        onclick="openWhatsApp('combo')"
+                        class="mt-7 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-neon-cyan hover:text-obsidian border border-white/15 hover:border-transparent text-white font-bold text-sm transition-all active:scale-95 cursor-pointer"
+                    >
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                        </svg>
+                        <span>Agendar call para o Combo</span>
+                    </button>
+                </div>
+
+                <!-- FORMATO 03: ATENDIMENTO INTELIGENTE COM IA (LISTA DE ESPERA -> GOOGLE SHEETS) -->
+                <div class="waitlist-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="font-mono text-xs uppercase tracking-wider text-slate-400">Formato 03</span>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-neon-amber">
+                                <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                                </svg>
+                                Vagas Esgotadas
                             </span>
                         </div>
 
                         <!-- Título com Ícone de Robô -->
                         <div class="flex items-center gap-3">
-                            <div class="w-11 h-11 rounded-2xl bg-[#2B9BF4]/15 border border-[#2B9BF4]/35 flex items-center justify-center shrink-0 shadow-sm">
+                            <div class="w-11 h-11 rounded-2xl bg-[#2B9BF4]/15 border border-[#2B9BF4]/35 flex items-center justify-center shrink-0 shadow-sm opacity-90">
                                 <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                    <!-- Antena Esquerda -->
                                     <rect x="8.5" y="18" width="3.5" height="17" rx="1.75" fill="#2B9BF4"/>
                                     <circle cx="10.25" cy="15.5" r="4.5" fill="#F1F5F9"/>
-                                    <!-- Antena Direita -->
                                     <rect x="52" y="18" width="3.5" height="17" rx="1.75" fill="#2B9BF4"/>
                                     <circle cx="53.75" cy="15.5" r="4.5" fill="#F1F5F9"/>
-                                    <!-- Orelhas -->
                                     <rect x="6" y="31" width="7" height="17" rx="3.5" fill="#2B9BF4"/>
                                     <rect x="51" y="31" width="7" height="17" rx="3.5" fill="#2B9BF4"/>
-                                    <!-- Cabeça -->
                                     <path d="M12 37C12 25.4 20.95 17 32 17C43.05 17 52 25.4 52 37V43C52 47.97 47.97 52 43 52H21C16.03 52 12 47.97 12 43V37Z" fill="#2B9BF4"/>
-                                    <!-- Visor -->
                                     <rect x="18" y="30" width="28" height="14" rx="7" fill="#F1F5F9"/>
-                                    <!-- Olhos -->
                                     <circle cx="26" cy="37" r="3.2" fill="#2B9BF4"/>
                                     <circle cx="38" cy="37" r="3.2" fill="#2B9BF4"/>
                                 </svg>
@@ -911,13 +1066,13 @@
                         </div>
 
                         <p class="mt-3 text-sm text-slate-300 leading-relaxed">
-                            Não perca vendas por demora. Um assistente no seu WhatsApp que responde, tira dúvidas e filtra clientes na hora.
+                            Assistente exclusivo no WhatsApp com infraestrutura dedicada. Implementação sob demanda em <strong class="text-white">lotes fechados</strong> para garantir máxima performance.
                         </p>
 
-                        <!-- Bloco Consultivo -->
+                        <!-- Bloco de Status do Lote -->
                         <div class="mt-5 pb-5 border-b border-white/10">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-neon-cyan/10 border border-neon-cyan/25 text-neon-cyan font-mono text-xs font-semibold">
-                                <span>&gt;_ Mais vendas sem aumentar equipe</span>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-neon-amber/10 border border-neon-amber/25 text-neon-amber font-mono text-xs font-semibold">
+                                <span>&gt;_ Lote 1 fechado • Lista de espera aberta</span>
                             </div>
                         </div>
 
@@ -947,10 +1102,10 @@
                                 </svg>
                                 <span><strong class="text-white">Vendas 24h:</strong> atende à noite, feriados e fins de semana</span>
                             </li>
-                            <li class="flex items-start gap-2.5 p-3 rounded-xl bg-neon-cyan/10 border border-neon-cyan/25">
-                                <span class="text-sm leading-none mt-0.5">⚡</span>
+                            <li class="flex items-start gap-2.5 p-3 rounded-xl bg-neon-amber/10 border border-neon-amber/25">
+                                <span class="text-sm leading-none mt-0.5">🔒</span>
                                 <span class="text-white font-medium text-xs sm:text-sm">
-                                    <strong class="text-neon-cyan">TEMPO LIVRE:</strong> Foque só em fechar negócios.
+                                    <strong class="text-neon-amber">ACESSO VIP:</strong> Cadastre-se para garantir vaga na próxima turma.
                                 </span>
                             </li>
                         </ul>
@@ -958,153 +1113,14 @@
 
                     <button 
                         type="button"
-                        onclick="openWhatsApp('chatbot')"
-                        class="mt-7 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-neon-whatsapp hover:text-obsidian border border-white/15 hover:border-transparent text-white font-bold text-sm transition-all active:scale-95 cursor-pointer"
+                        onclick="openWaitlistModal()"
+                        class="mt-7 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-neon-amber hover:text-obsidian border border-white/15 hover:border-transparent text-white font-bold text-sm transition-all active:scale-95 cursor-pointer"
                     >
-                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
                         </svg>
-                        <span>Avaliar IA em uma call</span>
+                        <span>Entrar na Lista de Espera VIP</span>
                     </button>
-                </div>
-
-                <!-- FORMATO 02: SITE ESTRATÉGICO DE CONVERSÃO -->
-                <div class="glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="font-mono text-xs uppercase tracking-wider text-slate-400">Formato 02</span>
-                            <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-slate-300">
-                                Essencial Profissional
-                            </span>
-                        </div>
-
-                        <h3 class="text-xl sm:text-2xl font-extrabold text-white">
-                            Site Estratégico de Conversão
-                        </h3>
-                        <p class="mt-3 text-sm text-slate-300 leading-relaxed">
-                            Um site rápido, moderno e persuasivo para passar autoridade e fechar clientes direto no WhatsApp.
-                        </p>
-
-                        <!-- Bloco Consultivo -->
-                        <div class="mt-5 pb-5 border-b border-white/10">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-neon-cyan/10 border border-neon-cyan/25 text-neon-cyan font-mono text-xs font-semibold">
-                                <span>&gt;_ Escopo sob medida • Sem mensalidade</span>
-                            </div>
-                        </div>
-
-                        <!-- Benefícios Enxutos -->
-                        <ul class="mt-5 space-y-3 text-sm text-slate-200">
-                            <li class="flex items-start gap-2.5">
-                                <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-                                </svg>
-                                <span><strong class="text-white">Design exclusivo:</strong> visual profissional adaptado ao celular</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-                                </svg>
-                                <span><strong class="text-white">Textos persuasivos:</strong> estrutura pensada para gerar orçamentos</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-                                </svg>
-                                <span><strong class="text-white">SEO para Google:</strong> encontrado por quem busca seu serviço</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-                                </svg>
-                                <span><strong class="text-white">Conversão direta:</strong> botões estratégicos para seu WhatsApp</span>
-                            </li>
-                            <li class="flex items-start gap-2.5 p-3 rounded-xl bg-neon-cyan/10 border border-neon-cyan/25">
-                                <span class="text-sm leading-none mt-0.5">🎁</span>
-                                <span class="text-white font-medium text-xs sm:text-sm">
-                                    <strong class="text-neon-cyan">BÔNUS:</strong> Domínio <span class="font-mono text-xs">.com.br</span> grátis por 1 ano.
-                                </span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <button 
-                        type="button"
-                        onclick="openWhatsApp('pacote1')"
-                        class="mt-7 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-neon-whatsapp hover:text-obsidian border border-white/15 hover:border-transparent text-white font-bold text-sm transition-all active:scale-95 cursor-pointer"
-                    >
-                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
-                        </svg>
-                        <span>Avaliar site em uma call</span>
-                    </button>
-                </div>
-
-                <!-- FORMATO 03 (DESTAQUE): COMBO POSICIONAMENTO DIGITAL -->
-                <div class="combo-highlight-wrapper flex">
-                    <div class="combo-highlight-inner w-full p-7 sm:p-8 flex flex-col justify-between relative">
-                        
-                        <div>
-                            <div class="flex items-center justify-between gap-2 mb-4">
-                                <span class="font-mono text-xs uppercase tracking-wider text-neon-orange font-bold">Formato 03</span>
-                                <span class="px-3 py-1 rounded-full bg-gradient-to-r from-neon-cyan to-neon-orange text-obsidian text-xs font-extrabold tracking-wide uppercase shadow-md">
-                                    ★ Combo Completo
-                                </span>
-                            </div>
-
-                            <h3 class="text-xl sm:text-2xl font-extrabold text-white">
-                                Combo Posicionamento Digital
-                            </h3>
-                            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
-                                Presença completa: seu site no Google, sua empresa no Maps e seu WhatsApp pronto para converter.
-                            </p>
-
-                            <!-- Bloco Consultivo -->
-                            <div class="mt-5 pb-5 border-b border-white/10">
-                                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-neon-orange/15 border border-neon-orange/30 text-neon-orange font-mono text-xs font-semibold">
-                                    <span>&gt;_ Ecossistema completo • Sem mensalidade</span>
-                                </div>
-                            </div>
-
-                            <!-- Benefícios Enxutos -->
-                            <ul class="mt-5 space-y-3 text-sm text-slate-200">
-                                <li class="flex items-start gap-2.5">
-                                    <svg class="w-4 h-4 text-neon-cyan shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-                                    </svg>
-                                    <span><strong class="text-white">Tudo do Site Estratégico:</strong> design sob medida, copy e SEO</span>
-                                </li>
-                                <li class="flex items-start gap-2.5">
-                                    <svg class="w-4 h-4 text-neon-orange shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-                                    </svg>
-                                    <span><strong class="text-white">Google Empresas + Maps:</strong> destaque para clientes da sua região</span>
-                                </li>
-                                <li class="flex items-start gap-2.5">
-                                    <svg class="w-4 h-4 text-neon-orange shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
-                                    </svg>
-                                    <span><strong class="text-white">WhatsApp Business organizado:</strong> catálogo e atendimento estruturados</span>
-                                </li>
-                                <li class="flex items-start gap-2.5 p-3 rounded-xl bg-gradient-to-r from-neon-cyan/10 to-neon-orange/10 border border-neon-orange/30">
-                                    <span class="text-sm leading-none mt-0.5">🎁</span>
-                                    <span class="text-white font-medium text-xs sm:text-sm">
-                                        <strong class="text-neon-orange">BÔNUS:</strong> Domínio <span class="font-mono text-xs">.com.br</span> grátis por 1 ano.
-                                    </span>
-                                </li>
-                            </ul>
-                        </div>
-
-                        <button 
-                            type="button"
-                            onclick="openWhatsApp('combo')"
-                            class="mt-7 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-neon-whatsapp hover:bg-[#20bd5a] text-obsidian font-extrabold text-sm shadow-xl shadow-neon-whatsapp/25 transition-all active:scale-95 cursor-pointer"
-                        >
-                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
-                            </svg>
-                            <span>Agendar call para o Combo</span>
-                        </button>
-                    </div>
                 </div>
 
             </div>
@@ -1177,16 +1193,132 @@
             <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
         </svg>
     </button>
+<!-- =====================================================================
+         7. MODAL LISTA DE ESPERA VIP (ENVIO DIRETO PARA GOOGLE SHEETS)
+         ===================================================================== -->
+    <div 
+        id="waitlistModal" 
+        class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-md transition-opacity"
+        role="dialog" 
+        aria-modal="true" 
+        aria-labelledby="waitlistModalTitle"
+    >
+        <div class="relative w-full max-w-md rounded-3xl bg-[#191E29] border border-neon-amber/35 p-6 sm:p-8 shadow-2xl shadow-black/80">
+            <!-- Botão Fechar -->
+            <button 
+                type="button" 
+                onclick="closeWaitlistModal()" 
+                aria-label="Fechar janela"
+                class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+            >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <!-- ESTADO 1: FORMULÁRIO -->
+            <div id="waitlistFormContainer">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neon-amber/15 border border-neon-amber/35 text-neon-amber font-mono text-[11px] font-bold uppercase mb-4">
+                    <span>🔒 Lote 1 Fechado • Reserva de Prioridade</span>
+                </div>
+
+                <h3 id="waitlistModalTitle" class="text-xl sm:text-2xl font-extrabold text-white leading-tight">
+                    Lista de Espera — IA no WhatsApp
+                </h3>
+                <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    Para manter a estabilidade dos servidores dedicados, abro novas implementações em <strong class="text-white">grupos fechados</strong>. Deixe seus dados para garantir prioridade na abertura do próximo lote.
+                </p>
+
+                <form id="waitlistForm" onsubmit="submitWaitlist(event)" class="mt-6 space-y-4">
+                    <div>
+                        <label for="wlName" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">
+                            Seu Nome *
+                        </label>
+                        <input 
+                            type="text" 
+                            id="wlName" 
+                            required 
+                            placeholder="Ex: Mariana Silva"
+                            class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 focus:border-neon-amber focus:outline-none text-white text-sm placeholder:text-slate-500 transition-colors"
+                        />
+                    </div>
+
+                    <div>
+                        <label for="wlCompany" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">
+                            Empresa ou Segmento *
+                        </label>
+                        <input 
+                            type="text" 
+                            id="wlCompany" 
+                            required 
+                            placeholder="Ex: Clínica Estética / Imobiliária"
+                            class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 focus:border-neon-amber focus:outline-none text-white text-sm placeholder:text-slate-500 transition-colors"
+                        />
+                    </div>
+
+                    <div>
+                        <label for="wlPhone" class="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-1.5">
+                            WhatsApp para Aviso *
+                        </label>
+                        <input 
+                            type="tel" 
+                            id="wlPhone" 
+                            required 
+                            placeholder="(21) 99999-9999"
+                            class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 focus:border-neon-amber focus:outline-none text-white text-sm placeholder:text-slate-500 transition-colors"
+                        />
+                    </div>
+
+                    <button 
+                        type="submit"
+                        id="wlSubmitBtn"
+                        class="mt-2 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-gradient-to-r from-neon-amber to-neon-orange hover:brightness-110 text-obsidian font-extrabold text-sm shadow-lg shadow-neon-amber/25 transition-all active:scale-95 cursor-pointer"
+                    >
+                        <span>Confirmar Minha Vaga na Lista VIP</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                        </svg>
+                    </button>
+
+                    <p class="text-[11px] text-center text-slate-400">
+                        Seus dados são salvos automaticamente na fila VIP da <strong class="text-slate-200">alicia.dev</strong>.
+                    </p>
+                </form>
+            </div>
+
+            <!-- ESTADO 2: CONFIRMAÇÃO DE ENVIO -->
+            <div id="waitlistSuccessContainer" class="hidden py-6 text-center">
+                <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-neon-whatsapp/15 border border-neon-whatsapp/40 flex items-center justify-center text-3xl">
+                    ✅
+                </div>
+                <h4 class="text-2xl font-extrabold text-white">
+                    Inscrição enviada
+                </h4>
+                <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                    Seu lugar na <strong class="text-neon-amber">Lista de Espera VIP</strong> foi registrado com sucesso. Avisarei você no WhatsApp assim que o próximo lote abrir.
+                </p>
+                <button 
+                    type="button"
+                    onclick="closeWaitlistModal()"
+                    class="mt-6 w-full px-5 py-3 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-bold text-sm transition-all cursor-pointer"
+                >
+                    Fechar
+                </button>
+            </div>
+        </div>
+    </div>
 
     <!-- =====================================================================
-         WHATSAPP (CALL DE DIAGNÓSTICO)
+         SCRIPTS (WHATSAPP + LISTA DE ESPERA GOOGLE SHEETS)
          ===================================================================== -->
     <script>
         const WHATSAPP_NUMBER = "5521965377073";
 
+        // Cole aqui a URL do App da Web gerada no Apps Script da planilha "Lista de Espera VIP — IA no WhatsApp (Lote 1)"
+        const GOOGLE_SHEETS_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwjO419MxevdyJ1YeoFevGLghYucFK6LxZpBtR5W3zmoFvPDjZIdmw3GA7kzwavzFwS/exec";
+
         const WHATSAPP_MESSAGES = {
             geral: "Olá, Alicia! Vi o site da alicia.dev e quero agendar uma call rápida de diagnóstico (15 min) para entender como melhorar o posicionamento digital da minha empresa.",
-            chatbot: "Olá, Alicia! Vi a solução de *Atendimento Inteligente com IA* no site da alicia.dev e quero agendar uma call rápida para entender como automatizar o atendimento no meu WhatsApp.",
             pacote1: "Olá, Alicia! Gostaria de marcar uma conversa rápida para avaliar o *Site Estratégico de Conversão* para o meu negócio.",
             combo: "Olá, Alicia! Quero agendar uma call de diagnóstico para entender como o *Combo Posicionamento Digital* pode ajudar minha empresa.",
             duvidas: "Olá, Alicia! Estava vendo o site da alicia.dev e gostaria de agendar 15 minutinhos para conversar sobre o meu negócio."
@@ -1201,6 +1333,77 @@
                 window.open(url, '_blank', 'noopener,noreferrer');
             } catch (error) {
                 console.error("Erro ao redirecionar para o WhatsApp:", error);
+            }
+        }
+
+        const waitlistModal = document.getElementById('waitlistModal');
+        const waitlistFormContainer = document.getElementById('waitlistFormContainer');
+        const waitlistSuccessContainer = document.getElementById('waitlistSuccessContainer');
+
+        function openWaitlistModal() {
+            waitlistFormContainer.classList.remove('hidden');
+            waitlistSuccessContainer.classList.add('hidden');
+            waitlistModal.classList.remove('hidden');
+            waitlistModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            setTimeout(() => document.getElementById('wlName').focus(), 100);
+        }
+
+        function closeWaitlistModal() {
+            waitlistModal.classList.add('hidden');
+            waitlistModal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        waitlistModal.addEventListener('click', (e) => {
+            if (e.target === waitlistModal) closeWaitlistModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !waitlistModal.classList.contains('hidden')) {
+                closeWaitlistModal();
+            }
+        });
+
+        // Envio direto para o Google Sheets (sem redirecionar ao WhatsApp)
+        async function submitWaitlist(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('wlName').value.trim();
+            const company = document.getElementById('wlCompany').value.trim();
+            const phone = document.getElementById('wlPhone').value.trim();
+            const submitBtn = document.getElementById('wlSubmitBtn');
+
+            if (!name || !company || !phone) return;
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span>Enviando inscrição...</span>';
+
+            try {
+                if (GOOGLE_SHEETS_WEBHOOK_URL && !GOOGLE_SHEETS_WEBHOOK_URL.includes("COLE_AQUI")) {
+                    await fetch(GOOGLE_SHEETS_WEBHOOK_URL, {
+                        method: "POST",
+                        mode: "no-cors",
+                        headers: { "Content-Type": "text/plain;charset=utf-8" },
+                        body: JSON.stringify({ name, company, phone })
+                    });
+                }
+
+                // Mostra a confirmação na tela e reseta o formulário
+                document.getElementById('waitlistForm').reset();
+                waitlistFormContainer.classList.add('hidden');
+                waitlistSuccessContainer.classList.remove('hidden');
+            } catch (err) {
+                console.error("Erro ao enviar para Google Sheets:", err);
+                alert("Não foi possível enviar agora. Tente novamente em instantes.");
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `
+                    <span>Confirmar Minha Vaga na Lista VIP</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                    </svg>
+                `;
             }
         }
     </script>
